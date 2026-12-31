@@ -36,7 +36,7 @@ Microphone Array (8ch, 16kHz, S16_LE)
 The resource package is downloaded automatically during compilation. To download it manually, use the following command to download it to the project root directory before compiling:
 
 ```bash
-wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_audio/speech_agent_audio_v1.1.0.tar.gz
+wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_audio/speech_agent_audio_v1.2.0.tar.gz
 ```
 
 ### 2. Command Word Configuration

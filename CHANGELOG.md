@@ -1,5 +1,9 @@
 # Changelog for package speech_agent_audio
 
+tros_1.4.0(2026-12-31)
+------------------
+1. 更新鉴权库，适配S100和S600
+
 tros_1.3.0(2026-11-16)
 ------------------
 1. 修复eos timeout设置异常问题
